@@ -165,6 +165,8 @@ batches that succeeded.
 browser. `grumi-check` gives developers the same building blocks. API documentation, limits and pricing are on
 [grumi.app/developers/](https://grumi.app/developers/).
 
+Related: [n8n-nodes-grumi](https://github.com/teunardio/n8n-nodes-grumi) brings the same checks to n8n workflows.
+
 ## Contributing
 
 Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
