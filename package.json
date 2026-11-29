@@ -1,0 +1,59 @@
+{
+  "name": "grumi-check",
+  "version": "0.1.0",
+  "description": "Privacy-first email address checks for browsers and Node: syntax, typos, role and placeholder addresses offline, domain checks via the Grumi API without sending a single address.",
+  "keywords": [
+    "email",
+    "email-validation",
+    "email-validator",
+    "email-verification",
+    "list-cleaning",
+    "typo",
+    "privacy",
+    "gdpr",
+    "mx",
+    "disposable-email"
+  ],
+  "homepage": "https://grumi.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/teunardio/grumi-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/teunardio/grumi-check/issues"
+  },
+  "license": "MIT",
+  "author": "Grumi <hello@grumi.app>",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run && tsc -p tsconfig.json",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/validator": "^13.15.10",
+    "typescript": "~5.9",
+    "validator": "^13.15.35",
+    "vitest": "^5.1.2"
+  }
+}
