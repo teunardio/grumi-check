@@ -6,7 +6,7 @@
  *
  * validator.js is MIT licensed:
  * Copyright (c) 2018 Chris O'Hara <cohara87@gmail.com>
- * The full license text is in the LICENSE file of this package (third-party notices).
+ * The full license text is in the THIRD_PARTY_NOTICES file of this package.
  */
 
 /* eslint-disable no-control-regex */

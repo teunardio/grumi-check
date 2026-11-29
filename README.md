@@ -171,4 +171,4 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-[MIT](LICENSE). The syntax check contains a reduced copy of validator.js (MIT); see the notice in [LICENSE](LICENSE).
+[MIT](LICENSE). The syntax check contains a reduced copy of validator.js (MIT); see [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
